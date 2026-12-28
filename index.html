@@ -1,0 +1,23 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Зёрна — демо сайта кофейни</title><meta name="robots" content="noindex"><meta name="description" content="Демонстрационный сайт вымышленной кофейни «Зёрна» с интерактивным меню, карточками напитков и галереей."><meta name="theme-color" content="#241910">
+<link rel="stylesheet" href="style.css">
+<body><svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="cup" viewBox="0 0 64 64"><path d="M7 23Q5 53 28 53T49 23Z M49 27Q65 23 58 36Q54 42 48 41 M9 58Q28 61 48 58 M21 16C14 9 25 10 21 4M33 16C26 9 37 10 33 4M22 33v2m11-2v2m-11 6q6 6 11 0" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="arr" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol></defs></svg>
+<main><section id="home">
+<div class="pics"><img class="active" src="4.webp" alt="Три чашки кофе в руках друзей"><img src="9.webp" alt="Круассаны"><img src="8.webp" alt="Столик у окна"></div>
+<header><a class="brand" href="#home"><svg><use href="#cup"/></svg>Зёрна</a>
+<nav><a href="#menu">Меню</a><a href="#about">О кофейне</a><a href="#gallery">Галерея</a><a href="#contacts">Контакты</a></nav>
+<a href="#contacts" class="location"><svg><use href="#pin"/></svg>Как добраться</a><button class="burger" aria-label="Навигация" aria-expanded="false">☰</button></header>
+<div class="intro"><small><b></b> Кофейня в центре Москвы</small>
+<h1 aria-live="polite"><span>Сначала</span><br><em>кофе.</em><svg class="stroke" viewBox="0 0 300 35"><path d="M5 26Q116 -2 293 13Q154 10 74 31"/></svg></h1>
+<p>Варим спешелти кофе, печём круассаны<br>и знаем по имени своих гостей.</p>
+<a class="cta" href="#menu">Смотреть меню <svg><use href="#arr"/></svg></a></div>
+<div class="bottom"><div class="hours"><i></i><span>Ежедневно с 8:00 до 22:00</span></div>
+<div class="controls"><span id="num">01</span><div class="line"><div></div></div>03<button aria-label="Предыдущий слайд"><svg style="transform:rotate(180deg)"><use href="#arr"/></svg></button><button aria-label="Следующий слайд"><svg><use href="#arr"/></svg></button></div></div></section>
+<div class="ticker" aria-hidden="true"></div>
+<section class="block" id="menu"><small>01 / Вкус дня</small><h2>Наше <em>меню</em></h2><div class="tabs"></div><div class="cards"></div></section>
+<section class="block" id="about"><img src="0.webp" alt="Приготовление фильтр-кофе"><article><small>02 / О кофейне</small><h2>Привет,<br>я <em>Иван.</em></h2><p>Я открыл «Зёрна», потому что хотел пить хороший кофе в двух шагах от дома. Нашёл помещение с большими окнами, поставил у входа длинный стол и позвал соседей на первую дегустацию.</p><p>Теперь каждое утро в восемь мы достаём из печи первую партию круассанов. А по субботам собираемся за тем самым столом и пробуем новое зерно. Присоединяйтесь!</p><a class="cta" href="#contacts">Зайти в гости <svg><use href="#arr"/></svg></a></article></section>
+<section class="block" id="gallery"><small>03 / Галерея</small><h2>У нас <em>внутри</em></h2><div class="photos"></div></section>
+<footer class="block" id="contacts"><small>04 / Контакты</small><h2>До <em>встречи!</em></h2><div class="details"><div>Москва, Покровка, 12<br>Ежедневно с 8:00 до 22:00</div><a class="cta" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=Москва%20Покровка%2012">Открыть на карте <svg><use href="#arr"/></svg></a></div><div class="end"><a href="#home" class="brand"><svg><use href="#cup"/></svg>Зёрна</a><span>Демо-проект · Кофейня вымышленная</span><a href="#home">Наверх ↑</a></div></footer></main>
+<dialog aria-label="Подробности"><button class="close" aria-label="Закрыть">×</button><div id="inside"></div></dialog><script src="main.js"></script></body></html>
